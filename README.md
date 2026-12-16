@@ -4,13 +4,13 @@
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/vivekanope123/2am-three-ingredient-snack/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799)
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799/vivekanope123/2am-three-ingredient-snack/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799)
 
-A three-ingredient 2 a.m. snack recipe from things already in the kitchen. The entry text, 514 of at most 600 characters:
+A three-ingredient 2 a.m. snack recipe from things already in the kitchen. The entry text, 550 of at most 600 characters:
 
-> Brown-butter banana toast. You need: one thick slice of bread, one ripe banana, one tablespoon of butter.
+> Brown-butter banana toast. Three ingredients: one thick slice of bread, one ripe banana, one tablespoon of butter.
 1. Melt the butter in a pan on medium heat until it foams and smells nutty, about 2 minutes.
-2. Toast the bread in the butter, 1 minute a side, until crisp and golden.
-3. Slice the banana over the toast, then spoon the remaining hot butter over the top so the edges soften.
-Eat standing at the counter. It tastes like banana bread that could not wait for an oven, and the washing-up is one pan and one knife.
+2. Toast the bread in the butter, 1 minute a side, until crisp and golden; set it on a plate.
+3. Lay banana slices in the hot pan for 30 seconds, then pile them on the toast and spoon the remaining butter over.
+Eat standing at the counter: it tastes like banana bread that could not wait for an oven, and the washing-up is one pan, one knife.
 
 ## How it was chosen
 

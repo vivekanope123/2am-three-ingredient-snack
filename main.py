@@ -15,7 +15,7 @@ RUNNERS_UP = {
     'Frozen peas, butter and hard cheese': (4, 3, 4, 5, 4),
 }
 
-WINNER = 'Brown-butter banana toast. You need: one thick slice of bread, one ripe banana, one tablespoon of butter.\n1. Melt the butter in a pan on medium heat until it foams and smells nutty, about 2 minutes.\n2. Toast the bread in the butter, 1 minute a side, until crisp and golden.\n3. Slice the banana over the toast, then spoon the remaining hot butter over the top so the edges soften.\nEat standing at the counter. It tastes like banana bread that could not wait for an oven, and the washing-up is one pan and one knife.'
+WINNER = 'Brown-butter banana toast. Three ingredients: one thick slice of bread, one ripe banana, one tablespoon of butter.\n1. Melt the butter in a pan on medium heat until it foams and smells nutty, about 2 minutes.\n2. Toast the bread in the butter, 1 minute a side, until crisp and golden; set it on a plate.\n3. Lay banana slices in the hot pan for 30 seconds, then pile them on the toast and spoon the remaining butter over.\nEat standing at the counter: it tastes like banana bread that could not wait for an oven, and the washing-up is one pan, one knife.'
 
 
 def main():
